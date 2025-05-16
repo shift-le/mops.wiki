@@ -1,6 +1,7 @@
 # 【git戦略】
 * [Gitコマンド（サルgit）](https://backlog.com/ja/git-tutorial/)
 * [merge](https://www.kagoya.jp/howto/rentalserver/webtrend/vscode/)
+* [merge思考](https://qiita.com/eric50905/items/fa0fe0d8430b5191688e)
 
 `使用する主なgitコマンド`
 
