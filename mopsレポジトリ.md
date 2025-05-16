@@ -1,0 +1,26 @@
+# 【git戦略】
+* [Gitコマンド（サルgit）](https://backlog.com/ja/git-tutorial/)
+* [merge](https://www.kagoya.jp/howto/rentalserver/webtrend/vscode/)
+
+`使用する主なgitコマンド`
+
+`merge`
+`commit`
+`push`
+`pull`
+`checkout`
+`branch`
+`（stash）`
+
+* ## ブランチ戦略
+
+![image](https://github.com/user-attachments/assets/81fdb2ef-4ccc-4e72-9a49-31543604a077)
+
+> ### main（基準ブランチ）
+> レビューやステップバックに使用
+> コーディング完了時、マージ作業でmainブランチに反映
+
+> ### 開発ブランチ　（＊上記画像のfeatureに該当）
+> 〇〇〇（管理or一般）_△△△（中分類機能名）
+
+![image](https://github.com/user-attachments/assets/e8ebe484-ba76-4459-a665-b8875936698b)
