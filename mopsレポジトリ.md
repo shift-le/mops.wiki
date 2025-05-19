@@ -11,6 +11,7 @@
 `pull`
 `checkout`
 `branch`
+`fetch`
 `（stash）`
 
 * ## ブランチ戦略
