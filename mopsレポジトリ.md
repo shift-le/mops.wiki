@@ -26,3 +26,6 @@
 > 〇〇〇（管理or一般）_△△△（中分類機能名）
 
 ![image](https://github.com/user-attachments/assets/e8ebe484-ba76-4459-a665-b8875936698b)
+
+## mergeルールについて
+> merge後は、適用したブランチで動作検証を実施する
