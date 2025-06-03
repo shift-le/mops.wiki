@@ -33,3 +33,4 @@
 ## アプリの保守性を高める機能
 `Playright（ブラウザ自動化テスト）`
 
+[動作検証のエビデンス](https://www.microsoft.com/ja-jp/biz/smb/column-windows-10-screen-record)
